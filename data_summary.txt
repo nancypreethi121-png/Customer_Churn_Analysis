@@ -1,0 +1,17 @@
+CUSTOMER CHURN DATA SUMMARY
+===========================
+Total records: 160
+Total columns: 6
+Unique customer IDs: 8
+Total missing values: 0
+
+Contract Distribution:
+contract
+Quarterly    55
+Annual       54
+Monthly      51
+
+Churn Distribution:
+churn
+0    128
+1     32

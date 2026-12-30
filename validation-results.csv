@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid dataset should load,Dataset loaded and checks passed,PASS,160 records checked
+T02,Missing or empty input,Empty dataset should be rejected,Dataset is empty,PASS,Empty DataFrame test executed
+T03,Constraint violation,Unknown contract should be rejected,Unknown contract category found,PASS,Invalid contract test executed
